@@ -30,8 +30,45 @@ Part_X1.
 
 Onshape Part Studio 建立教學，零件參數管理建立。
 
-
 Onshape 零組件轉出 stl 檔為定位方便，軸與孔不可以理想完整配合。
 須留餘隙，否則在轉出 stl 檔時將會將會與孔干涉，導致孔與軸疊合為一零件。
 
 圓柱體總高不可小於或者等於直徑，導入 V-rep 會無法辨識其為柱狀零件(軸)。V-rep 其便是軸為抓取零件之長寬比。
+
+Part_X2.
+
+sqlite3.exe 工具
+
+sqlite vcp.fossil
+
+    log in
+
+    pw
+
+    cap
+
+>.schema user
+
+>select login,pw cap from user
+
+更改user ps(password)
+
+>update user set up ='s' where login='****';
+
+Part_X3.
+
+fossil clone uri vcp.fossil(Filename)
+
+fossil open ./ ../ ../vcp.fossil
+
+進行改版
+
+fossil add.
+
+fossil remote -url off
+
+fossil commit -m "commit messenge"
+
+fossil push https://user@192.168.*.**
+
+key-in user passeword to complete push
