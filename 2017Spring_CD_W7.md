@@ -27,3 +27,13 @@ Solvespace , Onshape 的 one-link , fore-bar , eight-bar零件組圖，轉入V-r
 Part3.
 
 期中報告與自評
+
+Part_X1.
+
+Onshape Part Studio 建立教學，零件參數管理建立。
+
+
+Onshape 零組件轉出 stl 檔為定位方便，軸與孔不可以理想完整配合。
+須留餘隙，否則在轉出 stl 檔時將會將會與孔干涉，導致孔與軸疊合為一零件。
+
+圓柱體總高不可小於或者等於直徑，導入 V-rep 會無法辨識其為柱狀零件(軸)。V-rep 其便是軸為抓取零件之長寬比。
