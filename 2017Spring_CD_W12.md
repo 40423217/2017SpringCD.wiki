@@ -19,3 +19,6 @@ theoretical presentation：
 
 physical presentation：
 在期末考週必須完成實體模型製作，並以 videos 展示各階段的準備工作與執行結果。
+
+漸開線齒輪data：
+https://www.khkgears.co.jp/tw/gear_technology/pdf/3010gearguide_tw.pdf
