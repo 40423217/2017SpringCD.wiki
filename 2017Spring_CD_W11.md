@@ -1,8 +1,8 @@
-閱讀關於Onshape的Design paper，並且寫出心得
+1. 閱讀關於Onshape的Design paper，並且寫出心得
 
 
 
-寫出篩選學生數量的.py檔
+2.寫出篩選學生數量的.py檔
 
 移除學生姓名
 data = open ("./2b0503.txt", encoding="utf-8").read()
@@ -33,5 +33,5 @@ print(len(student), count)
 2. 數字或英文開頭處理程序較簡易且快速：
 數字一個字 1 位元，英文一個字母 8 位元。
 
-嘗試利用Cango做出正齒輪
+3.嘗試利用Cango做出正齒輪
 
