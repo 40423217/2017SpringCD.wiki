@@ -67,3 +67,7 @@ Part_X3.
     fossil push https://user@192.168.*.**
 
     key-in user passeword to complete push
+
+Part4.第二組fossil：
+
+    https://mde2a2.kmol.info/cdbg2/index
