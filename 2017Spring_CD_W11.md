@@ -38,3 +38,6 @@ Part2.寫出篩選學生數量的.py檔：
 
     3.嘗試利用Cango做出正齒輪
 
+Part3.第二組fossil：
+
+    https://mde2a2.kmol.info/cdbg2/index
