@@ -1,4 +1,4 @@
-Part1.偕同產品設計實習簡報。
+Part1.偕同產品設計實習簡報：
 
     Fossil SCM
 
@@ -26,6 +26,6 @@ Part1.偕同產品設計實習簡報。
 
     http://www.coppeliarobotics.com/
 
-Part2.第二組fossil
+Part2.第二組fossil：
 
     https://mde2a2.kmol.info/cdbg2/index
