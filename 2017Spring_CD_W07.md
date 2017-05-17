@@ -56,7 +56,7 @@ Part_X3.
 
     fossil open ./ ../ ../vcp.fossil
 
-  進行改版
+    進行改版
 
     fossil add.
 
