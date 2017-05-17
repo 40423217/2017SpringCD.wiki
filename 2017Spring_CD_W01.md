@@ -23,3 +23,5 @@ stunnel→config→stunnel.conf
 其設定檔內只要有分號"；"皆為註解
 
 http://www.coppeliarobotics.com/
+
+https://mde2a2.kmol.info/cdbg2/index
