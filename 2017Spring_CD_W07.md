@@ -1,74 +1,69 @@
-Part1.
+Part1.W7 起將要利用FOSSIL進行文字檔設計資料的版次管理。
 
-全自動的 start.bat
+    全自動的 start.bat
 
-近端的 fossil SCM + stunnel
+    近端的 fossil SCM + stunnel
 
-W7 起將要利用FOSSIL進行文字檔設計資料的版次管理.
+    協同產品設計課程有哪些文字檔案設計資料？
 
-協同產品設計課程有哪些文字檔案設計資料？
+    .py
 
-.py
+    .md
 
-.md
+    .bat
 
-.bat
+    reveal 與 pelican 的設計檔案
 
-reveal 與 pelican 的設計檔案
+Part2.Solvespace , Onshape 的 one-link , fore-bar , eight-bar零件組圖，轉入V-rep 進行速度控制(動畫模擬)。
+    
+    將stl零組件展示在分組網誌，能否多stl零組件集中在一個 html業面，協同？
 
-Part2.
-
-Solvespace , Onshape 的 one-link , fore-bar , eight-bar零件組圖，轉入V-rep 進行速度控制(動畫模擬)
-
-將stl零組件展示在分組網誌，能否多stl零組件集中在一個 html業面，協同？
-
-Part3.
-
-期中報告與自評
+Part3.期中報告與自評。
 
 Part_X1.
 
-Onshape Part Studio 建立教學，零件參數管理建立。
+    Onshape Part Studio 建立教學，零件參數管理建立。
 
-Onshape 零組件轉出 stl 檔為定位方便，軸與孔不可以理想完整配合。
-須留餘隙，否則在轉出 stl 檔時將會將會與孔干涉，導致孔與軸疊合為一零件。
+    Onshape 零組件轉出 stl 檔為定位方便，軸與孔不可以理想完整配合。
 
-圓柱體總高不可小於或者等於直徑，導入 V-rep 會無法辨識其為柱狀零件(軸)。V-rep 其便是軸為抓取零件之長寬比。
+    須留餘隙，否則在轉出 stl 檔時將會將會與孔干涉，導致孔與軸疊合為一零件。
+
+    圓柱體總高不可小於或者等於直徑，導入 V-rep 會無法辨識其為柱狀零件(軸)。V-rep 其便是軸為抓取零件之長寬比。
 
 Part_X2.
 
-sqlite3.exe 工具
+    sqlite3.exe 工具
 
-sqlite vcp.fossil
+    sqlite vcp.fossil
 
-    log in
+        log in
 
-    pw
+        pw
 
-    cap
+        cap
 
->.schema user
+    >.schema user
 
->select login,pw cap from user
+    >select login,pw cap from user
 
-更改user ps(password)
+    更改user ps(password)
 
->update user set up ='s' where login='****';
+    >update user set up ='s' where login='****';
 
 Part_X3.
 
-fossil clone uri vcp.fossil(Filename)
+    fossil clone uri vcp.fossil(Filename)
 
-fossil open ./ ../ ../vcp.fossil
+    fossil open ./ ../ ../vcp.fossil
 
-進行改版
+  進行改版
 
-fossil add.
+    fossil add.
 
-fossil remote -url off
+    fossil remote -url off
 
-fossil commit -m "commit messenge"
+    fossil commit -m "commit messenge"
 
-fossil push https://user@192.168.*.**
+    fossil push https://user@192.168.*.**
 
-key-in user passeword to complete push
+    key-in user passeword to complete push
