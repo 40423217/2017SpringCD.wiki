@@ -30,7 +30,7 @@ Part2.齒輪嚙合方法：
 
     半齒角計算=( 360 / 齒數 )/2
 
-    參考：
+  參考：
 
     https://mde2a2.kmol.info/cdbg2/wiki?name=%E6%BC%B8%E9%96%8B%E7%B7%9A%E6%AD%A3%E9%BD%92%E8%BC%AA
 
