@@ -35,3 +35,7 @@ Part2.齒輪嚙合方法：
     https://mde2a2.kmol.info/cdbg2/wiki?name=%E6%BC%B8%E9%96%8B%E7%B7%9A%E6%AD%A3%E9%BD%92%E8%BC%AA
 
 Part3.協同完成齒輪機構導入四足行走機構：
+
+Part4.第二組fossil：
+
+    https://mde2a2.kmol.info/cdbg2/index
