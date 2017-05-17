@@ -29,3 +29,7 @@ Part1.本週起各組將進行期末協同實習專案規劃與執行，請各�
     漸開線齒輪data：
 
     https://www.khkgears.co.jp/tw/gear_technology/pdf/3010gearguide_tw.pdf
+
+Part2.第二組fossil：
+
+    https://mde2a2.kmol.info/cdbg2/index
